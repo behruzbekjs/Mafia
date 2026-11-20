@@ -1,0 +1,7 @@
+[project]
+name = "mafia-telegram-bot"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "aiogram>=3.33.0",
+]
